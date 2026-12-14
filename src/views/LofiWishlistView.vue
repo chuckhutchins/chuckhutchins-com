@@ -31,9 +31,6 @@
           </a>
         </li>
         <li>
-          Stick/Immersion Blender (detachable head/body, jar-sized head, aiming for 600W motor but like I'm no pro or anything so I trust everyone else's knowledge/budget more)
-        </li>
-        <li>
           Engineer PZ-58 Screw Extractor
           <a href="https://www.amazon.com/ENGINEER-PZ-58-Extractor-Combination-fasteners/dp/B002L6HJAA" target="_blank">
             Amazon
@@ -75,6 +72,9 @@
     <div>
       <h2>Changelog</h2>
       <ul class="list">
+        <li>
+          2026-12-14 &ndash; Removed item received for birthday. [Stick/Immersion Blender]
+        </li>
         <li>
           2026-12-07 &ndash; Added items for birthday/Christmas. [Electric Air Duster, Ground Beef]
         </li>
