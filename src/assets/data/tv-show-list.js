@@ -4075,9 +4075,9 @@ export const tvShowList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1615146654/chuckhutchins/tv-shows/the-great-british-baking-show_tpgtth.jpg',
     start: '2026-11-14',
-    end: '',
+    end: '2026-11-28',
     rating: '',
-    finish: false,
+    finish: true,
   },
   {
     index: 341,
