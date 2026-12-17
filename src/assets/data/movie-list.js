@@ -1330,4 +1330,14 @@ export const movieList = [
     rating: '',
     finish: true,
   },
+  {
+    index: 132,
+    title: 'Gianmarco Soresi: God Forbid',
+    platform: '',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/gianmarco-soresi-god-forbid_ojbahd.jpg',
+    end: '2026-12-07',
+    rating: '',
+    finish: true,
+  },
 ];

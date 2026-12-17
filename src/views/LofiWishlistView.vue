@@ -19,12 +19,6 @@
           </a>
         </li>
         <li>
-          Snowdonia Black Bomber Cheddar
-          <a href="https://www.dorothylane.com/item/snowdoniacheesecoblackbomberextramaturecheddar" target="_blank">
-            Dorothy Lane
-          </a>
-        </li>
-        <li>
           Coffee, For Here
           <a href="https://bookshop.org/p/books/coffee-for-here-morgan-eckroth/b37b4c408792e72b?ean=9798217035366&bkshp-astro=t" target="_blank">
             Bookshop.org
@@ -64,6 +58,18 @@
           Ground Beef (aiming for 85/15 if there are options)
         </li>
         <li>
+          Little Ghost Gift Certificate
+          <a href="https://order.toasttab.com/egiftcards/little-ghost" target="_blank">
+            Little Ghost
+          </a>
+        </li>
+        <li>
+          OWL Gift Certificate
+          <a href="https://order.toasttab.com/egiftcards/o-w-l" target="_blank">
+            OWL
+          </a>
+        </li>
+        <li>
           [PENDING] Carhartt beanie (black) with the badge removed, but have stitching that says "ope." or "oof." or "ouch." or something
         </li>
       </ul>
@@ -72,6 +78,9 @@
     <div>
       <h2>Changelog</h2>
       <ul class="list">
+        <li>
+          2026-12-17 &ndash; Added items for Christmas. [Little Ghost Gift Card, OWL Gift Card] Removed item received for birthday. [Snowdonia Black Bomber Cheddar]
+        </li>
         <li>
           2026-12-14 &ndash; Removed item received for birthday. [Stick/Immersion Blender]
         </li>
