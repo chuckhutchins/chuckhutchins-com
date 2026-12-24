@@ -13,18 +13,6 @@
           Starbucks Gift Card
         </li>
         <li>
-          Tobacco &amp; Oakmoss Soap (probably 5 or 6 bars)
-          <a href="https://cellardoorbathsupply.com/collections/the-black-collection/products/tobacco-oakmoss-bar-soap" target="_blank">
-            Cellar Door Bath Supply
-          </a>
-        </li>
-        <li>
-          Coffee, For Here
-          <a href="https://bookshop.org/p/books/coffee-for-here-morgan-eckroth/b37b4c408792e72b?ean=9798217035366&bkshp-astro=t" target="_blank">
-            Bookshop.org
-          </a>
-        </li>
-        <li>
           Engineer PZ-58 Screw Extractor
           <a href="https://www.amazon.com/ENGINEER-PZ-58-Extractor-Combination-fasteners/dp/B002L6HJAA" target="_blank">
             Amazon
@@ -40,12 +28,6 @@
           Mercer Knife Guard
           <a href="https://www.amazon.com/Mercer-Culinary-Knife-Guard-Inch/dp/B005P0OSTO?sr=8-1" target="_blank">
             Amazon
-          </a>
-        </li>
-        <li>
-          Handheld Eraser
-          <a href="https://blackwing602.com/products/blackwing-handheld-eraser-and-holder?variant=43544757895356" target="_blank">
-            Blackwing
           </a>
         </li>
         <li>
@@ -78,6 +60,9 @@
     <div>
       <h2>Changelog</h2>
       <ul class="list">
+        <li>
+          2026-12-24 &ndash; Removed items received for Christmas. [Tobacco &amp; Oakmoss Soap, Coffee For Here, Handheld Eraser]
+        </li>
         <li>
           2026-12-17 &ndash; Added items for Christmas. [Little Ghost Gift Card, OWL Gift Card] Removed item received for birthday. [Snowdonia Black Bomber Cheddar]
         </li>

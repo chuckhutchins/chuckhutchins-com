@@ -2121,9 +2121,9 @@ export const bookList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/the-mosshearts-promise_gjcoyk.jpg',
     start: '2026-10-28',
-    end: '',
+    end: '2026-12-20',
     rating: '',
-    finish: false,
+    finish: true,
   },
   {
     index: 178,
@@ -2244,5 +2244,29 @@ export const bookList = [
     end: '2026-12-15',
     rating: '',
     finish: true,
+  },
+  {
+    index: 188,
+    title: 'Legends & Lattes: The Graphic Novel',
+    author: 'Travis Baldree',
+    medium: 'Hardcover',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/legends-and-lattes-graphic-novel_npr9be.jpg',
+    start: '2026-12-21',
+    end: '',
+    rating: '',
+    finish: false,
+  },
+  {
+    index: 189,
+    title: 'The Gunslinger',
+    author: 'Stephen King',
+    medium: 'Kindle',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/the-gunslinger_nkdbg5.jpg',
+    start: '2026-12-21',
+    end: '',
+    rating: '',
+    finish: false,
   },
 ];

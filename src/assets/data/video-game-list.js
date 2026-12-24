@@ -1315,7 +1315,7 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/squeakross_eiim1w.png',
     start: '2026-02-06',
-    end: '',
+    end: '2026-06-19',
     rating: '',
     finish: false,
   },
@@ -1436,7 +1436,7 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/strange-jigsaws_nft0y2.png',
     start: '2026-06-05',
-    end: '',
+    end: '2026-06-05',
     rating: '',
     finish: false,
   },
@@ -1480,9 +1480,9 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/the-mermaid-mask_qmiluj.png',
     start: '2026-08-21',
-    end: '',
+    end: '2026-12-22',
     rating: '',
-    finish: false,
+    finish: true,
   },
   {
     index: 135,
@@ -1524,9 +1524,9 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/escape-academy-2_pmz6fj.png',
     start: '2026-11-08',
-    end: '',
+    end: '2026-12-20',
     rating: '',
-    finish: false,
+    finish: true,
   },
   {
     index: 139,
