@@ -4087,9 +4087,9 @@ export const tvShowList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1615146654/chuckhutchins/tv-shows/cyberpunk-edgerunners-2_ntyzgf.jpg',
     start: '2026-11-15',
-    end: '',
+    end: '2026-12-18',
     rating: '',
-    finish: false,
+    finish: true,
   },
   {
     index: 342,
