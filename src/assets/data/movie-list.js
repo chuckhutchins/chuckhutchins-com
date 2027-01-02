@@ -1340,4 +1340,84 @@ export const movieList = [
     rating: '',
     finish: true,
   },
+  {
+    index: 133,
+    title: 'Fast Times at Ridgemont High',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/fast-times-at-ridgemont-high_sjxqsa.jpg',
+    end: '2026-12-26',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 134,
+    title: 'American Pie',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/american-pie_avq7n6.jpg',
+    end: '2026-12-27',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 135,
+    title: 'EuroTrip',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/eurotrip_ydd5nq.jpg',
+    end: '2026-12-27',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 136,
+    title: 'The Girl Next Door',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/the-girl-next-door_ofzu9q.jpg',
+    end: '2026-12-28',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 137,
+    title: 'Harold & Kumar Go to White Castle',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/harold-and-kumar_ji7e41.jpg',
+    end: '2026-12-29',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 138,
+    title: 'Waiting...',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/waiting_to92ob.jpg',
+    end: '2026-12-30',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 139,
+    title: 'Beerfest',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/beerfest_qmzxoa.jpg',
+    end: '2026-12-31',
+    rating: '',
+    finish: true,
+  },
+  {
+    index: 140,
+    title: 'Superbad',
+    platform: 'DVD',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/v1688729406/chuckhutchins/movies/superbad_i24ncg.jpg',
+    end: '2027-01-01',
+    rating: 'Like',
+    finish: true,
+  },
 ];
