@@ -2827,7 +2827,7 @@ export const tvShowList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1615146654/chuckhutchins/tv-shows/chuck_ddgogf.jpg',
     start: '2023-12-16',
-    end: '',
+    end: '2023-12-16',
     rating: '',
     finish: false,
   },
@@ -4102,5 +4102,17 @@ export const tvShowList = [
     end: '2026-11-24',
     rating: 'Like',
     finish: true,
+  },
+  {
+    index: 343,
+    title: 'Harry Potter',
+    season: '1',
+    platform: '',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/f_auto/v1615146654/chuckhutchins/tv-shows/harry-potter_fl7mes.jpg',
+    start: '2026-12-27',
+    end: '',
+    rating: '',
+    finish: false,
   },
 ];

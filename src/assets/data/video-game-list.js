@@ -937,11 +937,11 @@ export const videoGameList = [
   {
     index: 86,
     title: 'Baldur\'s Gate 3',
-    platform: 'PC',
+    platform: 'PC, PS5',
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/baldurs-gate-3_ucproe.png',
     start: '2023-08-12',
-    end: '',
+    end: '2023-09-24',
     rating: 'Like',
     finish: false,
   },
@@ -1161,7 +1161,7 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/mario-party-superstars_jiq2iq.png',
     start: '2024-08-18',
-    end: '',
+    end: '2025-02-14',
     rating: '',
     finish: false,
   },
@@ -1304,7 +1304,7 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/hyrule-warriors-age-of-imprisonment_vfvtbj.png',
     start: '2025-12-28',
-    end: '',
+    end: '2026-01-01',
     rating: '',
     finish: false,
   },
@@ -1535,6 +1535,17 @@ export const videoGameList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/grand-theft-auto-6_yegmf7.png',
     start: '2026-11-20',
+    end: '',
+    rating: '',
+    finish: false,
+  },
+  {
+    index: 140,
+    title: 'Thank Goodness You\'re Here',
+    platform: 'Switch 2',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/f_auto/v1688421140/chuckhutchins/video-games/thank-goodness-youre-here_om8btp.png',
+    start: '2026-12-29',
     end: '',
     rating: '',
     finish: false,

@@ -1617,7 +1617,7 @@ export const bookList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/the-colour-of-magic_tvsxvt.jpg',
     start: '2026-03-23',
-    end: '',
+    end: '2026-04-06',
     rating: '',
     finish: false,
   },
@@ -2253,9 +2253,9 @@ export const bookList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/legends-and-lattes-graphic-novel_npr9be.jpg',
     start: '2026-12-21',
-    end: '',
-    rating: '',
-    finish: false,
+    end: '2026-12-28',
+    rating: 'Like',
+    finish: true,
   },
   {
     index: 189,
@@ -2265,6 +2265,18 @@ export const bookList = [
     image:
       'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/the-gunslinger_nkdbg5.jpg',
     start: '2026-12-21',
+    end: '',
+    rating: '',
+    finish: false,
+  },
+  {
+    index: 190,
+    title: 'Dungeon Crawler Carl: The Graphic Novel, Volume 1',
+    author: '',
+    medium: 'Paperback',
+    image:
+      'https://res.cloudinary.com/innocent/image/upload/f_auto,w_315,h_475,c_pad,b_auto:predominant/v1688472121/chuckhutchins/books/dungeon-crawler-carl-graphic-novel-vol-1_o0bxor.jpg',
+    start: '2027-01-01',
     end: '',
     rating: '',
     finish: false,
